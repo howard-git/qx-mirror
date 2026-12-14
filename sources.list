@@ -1,0 +1,31 @@
+# 稳定名（你自己定的，永远不变） | 上游仓库 | 找回用的正则（按名字找，不按路径找）
+# QX 里只写: https://raw.githubusercontent.com/<你的用户名>/qx-mirror/main/out/<稳定名>
+
+# --- 羊毛脚本（最爱改名的一个）---
+wool_weibo.snippet      | fmz200/wool_scripts  | QuantumultX/.*weibo.*\.snippet
+wool_all.snippet        | fmz200/wool_scripts  | QuantumultX/rewrite/rewrite\.snippet
+
+# --- 墨鱼 ddgksf2013 ---
+ddgk_ownuse.conf        | ddgksf2013/dev       | ForOwnUse\.conf
+ddgk_weiboads.conf      | ddgksf2013/Rewrite   | AdBlock/WeiboAds\.conf
+ddgk_applet.conf        | ddgksf2013/Rewrite   | AdBlock/Applet\.conf
+ddgk_youtube.conf       | ddgksf2013/Rewrite   | AdBlock/YoutubeAds\.conf
+ddgk_wechaturl.conf     | ddgksf2013/Rewrite   | Function/UnblockURLinWeChat\.conf
+ddgk_streaming.list     | ddgksf2013/Filter    | Streaming\.list
+ddgk_unbreak.list       | ddgksf2013/Filter    | Unbreak\.list
+
+# --- 其他去广告/脚本 ---
+tieba_qx.conf           | app2smile/rules      | module/tieba-qx\.conf
+zheye.snippet           | blackmatrix7/ios_rule_script | script/zheye/zheye\.snippet
+wechat.list             | blackmatrix7/ios_rule_script | rule/QuantumultX/WeChat/WeChat\.list
+cats_adrules.conf       | Cats-Team/AdRules    | qx\.conf | main
+kop_ipapi.js            | KOP-XIAO/QuantumultX | Scripts/IP_API\.js
+kop_parser.js           | KOP-XIAO/QuantumultX | Scripts/resource-parser\.js
+kop_uiaction.json       | KOP-XIAO/QuantumultX | Scripts/UI-Action\.json
+kop_streamcheck.js      | KOP-XIAO/QuantumultX | Scripts/streaming-ui-check\.js
+
+# --- 图标（这次坏的两个，顺手钉住）---
+icon_vip.png            | Koolson/Qure         | IconSet/mini/.*vip.*\.png
+icon_tieba.png          | Koolson/Qure         | IconSet/mini/.*baidu.*\.png
+icon_zhihu.png          | ddgksf2013/Icon      | qx/zhihu\.png
+icon_xianyu.png         | ddgksf2013/Icon      | qx/xianyu\.png

@@ -18,7 +18,7 @@ ddgk_unbreak.list       | ddgksf2013/Filter    | Unbreak\.list
 tieba_qx.conf           | app2smile/rules      | module/tieba-qx\.conf
 zheye.snippet           | blackmatrix7/ios_rule_script | script/zheye/zheye\.snippet
 wechat.list             | blackmatrix7/ios_rule_script | rule/QuantumultX/WeChat/WeChat\.list
-cats_adrules.conf       | Cats-Team/AdRules    | qx\.conf | main
+# cats_adrules.conf  | Cats-Team/AdRules | qx\.conf | main   # 9MB，没必要每天镜像，QX 继续直接订上游
 kop_ipapi.js            | KOP-XIAO/QuantumultX | Scripts/IP_API\.js
 kop_parser.js           | KOP-XIAO/QuantumultX | Scripts/resource-parser\.js
 kop_uiaction.json       | KOP-XIAO/QuantumultX | Scripts/UI-Action\.json

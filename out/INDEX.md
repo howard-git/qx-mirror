@@ -1,5 +1,5 @@
-| wool_weibo.snippet | [QuantumultX/rewrite/split/partW/WeiBo.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partW/WeiBo.snippet) | main | ba0c19e | 9579 B |
-| wool_all.snippet | [QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet) | main | ba0c19e | 366135 B |
+| wool_weibo.snippet | [QuantumultX/rewrite/split/partW/WeiBo.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partW/WeiBo.snippet) | main | 6a23792 | 9579 B |
+| wool_all.snippet | [QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet) | main | 6a23792 | 366135 B |
 | ddgk_ownuse.conf | [ForOwnUse.conf](https://raw.githubusercontent.com/ddgksf2013/dev/master/ForOwnUse.conf) | master | c313bb5 | 603 B |
 | ddgk_weiboads.conf | [AdBlock/WeiboAds.conf](https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/WeiboAds.conf) | master | dc3ea2c | 19438 B |
 | ddgk_applet.conf | [AdBlock/Applet.conf](https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Applet.conf) | master | dc3ea2c | 2970 B |

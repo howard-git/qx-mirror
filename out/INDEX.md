@@ -14,7 +14,7 @@
 | kop_parser.js | [Scripts/resource-parser.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js) | master | d360c3a | 401523 B |
 | kop_uiaction.json | [Scripts/UI-Action.json](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/UI-Action.json) | master | d360c3a | 2713 B |
 | kop_streamcheck.js | [Scripts/streaming-ui-check.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js) | master | d360c3a | 25217 B |
-| icon_vip.png | [IconSet/mini/VIP.png](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/VIP.png) | master | b16b260 | 2666 B |
-| icon_tieba.png | [IconSet/mini/Baidu_Cloud.png](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Baidu_Cloud.png) | master | b16b260 | 3760 B |
+| icon_vip.png | [IconSet/mini/VIP.png](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/VIP.png) | master | 4ec0bc9 | 2666 B |
+| icon_tieba.png | [IconSet/mini/Baidu_Cloud.png](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Baidu_Cloud.png) | master | 4ec0bc9 | 3760 B |
 | icon_zhihu.png | [qx/zhihu.png](https://raw.githubusercontent.com/ddgksf2013/Icon/master/qx/zhihu.png) | master | 533a5c5 | 9282 B |
 | icon_xianyu.png | [qx/xianyu.png](https://raw.githubusercontent.com/ddgksf2013/Icon/master/qx/xianyu.png) | master | 533a5c5 | 8349 B |

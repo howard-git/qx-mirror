@@ -1,8 +1,0 @@
-ddgk_ownuse.conf
-ddgk_applet.conf
-ddgk_youtube.conf
-ddgk_wechaturl.conf
-ddgk_streaming.list
-tieba_qx.conf
-wechat.list
-icon_tieba.png

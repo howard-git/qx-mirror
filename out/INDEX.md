@@ -1,5 +1,5 @@
-| wool_weibo.snippet | [QuantumultX/rewrite/split/partW/WeiBo.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partW/WeiBo.snippet) | main | d9154b4 | 9579 B |
-| wool_all.snippet | [QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet) | main | d9154b4 | 366151 B |
+| wool_weibo.snippet | [QuantumultX/rewrite/split/partW/WeiBo.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partW/WeiBo.snippet) | main | 20ffaf0 | 9579 B |
+| wool_all.snippet | [QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet) | main | 20ffaf0 | 366151 B |
 | ddgk_ownuse.conf | [ForOwnUse.conf](https://raw.githubusercontent.com/ddgksf2013/dev/master/ForOwnUse.conf) | master | c313bb5 | 603 B |
 | ddgk_weiboads.conf | [AdBlock/WeiboAds.conf](https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/WeiboAds.conf) | master | dc3ea2c | 19438 B |
 | ddgk_applet.conf | [AdBlock/Applet.conf](https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Applet.conf) | master | dc3ea2c | 2970 B |
@@ -10,10 +10,10 @@
 | tieba_qx.conf | [module/tieba-qx.conf](https://raw.githubusercontent.com/app2smile/rules/master/module/tieba-qx.conf) | master | df6366a | 967 B |
 | zheye.snippet | [script/zheye/zheye.snippet](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/zheye/zheye.snippet) | master | 0b6897d | 5623 B |
 | wechat.list | [rule/QuantumultX/WeChat/WeChat.list](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list) | master | 0b6897d | 1556 B |
-| kop_ipapi.js | [Scripts/IP_API.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/IP_API.js) | master | 2fc299d | 5328 B |
-| kop_parser.js | [Scripts/resource-parser.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js) | master | 2fc299d | 419043 B |
-| kop_uiaction.json | [Scripts/UI-Action.json](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/UI-Action.json) | master | 2fc299d | 2713 B |
-| kop_streamcheck.js | [Scripts/streaming-ui-check.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js) | master | 2fc299d | 25217 B |
+| kop_ipapi.js | [Scripts/IP_API.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/IP_API.js) | master | 5bf6185 | 5328 B |
+| kop_parser.js | [Scripts/resource-parser.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js) | master | 5bf6185 | 439456 B |
+| kop_uiaction.json | [Scripts/UI-Action.json](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/UI-Action.json) | master | 5bf6185 | 2713 B |
+| kop_streamcheck.js | [Scripts/streaming-ui-check.js](https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js) | master | 5bf6185 | 25217 B |
 | icon_vip.png | [IconSet/mini/VIP.png](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/VIP.png) | master | 4ec0bc9 | 2666 B |
 | icon_tieba.png | [IconSet/mini/Baidu_Cloud.png](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Baidu_Cloud.png) | master | 4ec0bc9 | 3760 B |
 | icon_zhihu.png | [qx/zhihu.png](https://raw.githubusercontent.com/ddgksf2013/Icon/master/qx/zhihu.png) | master | 533a5c5 | 9282 B |
